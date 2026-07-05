@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter / temporary
+.ipynb_checkpoints/
+*.tmp
+*.bak
+*.swp
+
+# logs
+*.log
+
+# datasets
+data/
+datasets/
+CUB_200_2011/
+images_split/
+
+# training outputs
+output/
+outputs/
+runs/
+wandb/
+
+# checkpoints / model weights
+*.pth
+*.pt
+*.ckpt
+*.tar
+*.zip
+*.rar
+
+# system files
+.DS_Store
